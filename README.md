@@ -3,7 +3,7 @@
 ## Einführung
 
 Das Ziel ist es, eine Angel zu bauen, welche ein Spiel steuert.
-Dieses Repo behandet nur die Angel. Das Spiel hat sein Eigenes Repo
+Dieses Repo behandet nur die Angel. Das Spiel hat sein Eigenes Repo (https://github.com/ManuYT-dev/Hack-n-Hook)
 
 ## Bestandteile
 
