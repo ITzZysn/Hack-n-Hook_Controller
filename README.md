@@ -13,4 +13,7 @@ Ganz unten sitzt ein Heltec WIFI Kit 32 v3 welches mit einem Rotary Encoder (wel
 ## Struktur
 
 Im Folder `3D_Modelle_Rute` sind alle 3D Modelle beinhaltet und in `ESP32_Code` ist der Code des ESPs.
-HIER BILD EINFÜGEN
+
+## Ergebnis
+
+<img src="readme/IMG_20261128_101141688.jpg">
